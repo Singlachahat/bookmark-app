@@ -31,6 +31,8 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for step-by-step instructions:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Push to GitHub and deploy on Vercel with env vars
+- **Supabase**: add your production redirect URL (`https://YOUR_VERCEL_URL/auth/callback`) under Authentication → URL Configuration
+- **Google Auth**: ensure OAuth redirect URI and (optionally) add your Vercel URL to Authorized JavaScript origins
